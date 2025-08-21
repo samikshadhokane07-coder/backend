@@ -1,0 +1,123 @@
+import bodyParser from 'body-parser';
+import { it } from 'node:test';
+
+const express  = require('express');
+const app = express ();
+
+let userdata =null;
+app.post('/register ',(req,res)=>);
+const(message,email,password)=req.body;
+it(!Name || !email || !password);
+res.status(400).send('please fill requried all field');
+
+}
+
+
+});
+
+userdata= { Name,email,password }; 
+res.json({
+    message: "user register succesfully";
+    user:{
+        name;
+
+        email;
+
+    );
+});
+
+app.get('/profile',(req,res)=>{
+    if(userdata){
+      const userschema = Mongoose.schema(
+        name:{type: string,requried:true};
+        email:{type: sring,requried:true,uniqe:true};
+    }
+);
+const user =Mongoose.model("user", userschema);
+
+const newuser = new user({name,email,password});
+await newuser.save();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+      
+
+
+        
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    ];
+
+
+
+
+
+
+
+
+
+
+
+
+// var a = 30;
+// var b = 20;
+
+// app.get('/addition',(req,res) =>{
+//     var sum = a+b;
+//     res.send(sum);
+    
+//     app.get('/substraction',(req,res) =>{
+//         var sum = a+b;
+//         res.send(sum);
+        
+//         app.get('multiplication',(req,res) =>{
+//             var sum = a+b;
+//             res.send(sum);
+            
+//             app.get('division',(req,res,) =>{
+//                 var sum = a+b;
+//                 res.send(sum);
+
+
+ 
